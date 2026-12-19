@@ -1,0 +1,90 @@
+/* Beat Riot pages: the game's night purple, with cyan, pink and lime neon. */
+:root {
+  --night: #120829;
+  --panel: #1f1042;
+  --text: #efeaff;
+  --soft: #b7abd9;
+  --cyan: #3fe8ff;
+  --pink: #ff4fa8;
+  --line: #43307a;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--night); }
+
+body {
+  margin: 0;
+  color: var(--text);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+header { background: #25104f; border-bottom: 4px solid var(--pink); }
+
+header .bar {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+header img { width: 44px; height: 44px; border-radius: 10px; }
+
+header .name {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--text);
+  text-decoration: none;
+  margin-right: auto;
+}
+
+header nav { display: flex; gap: 18px; flex-wrap: wrap; }
+header nav a { color: var(--text); text-decoration: none; font-size: 15px; padding: 6px 0; }
+header nav a:hover, header nav a[aria-current="page"] { color: var(--cyan); text-decoration: underline; }
+
+main {
+  max-width: 820px;
+  margin: 28px auto;
+  padding: 28px 32px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+h1 { font-size: 34px; line-height: 1.2; margin: 0 0 6px; }
+h2 { font-size: 22px; margin: 32px 0 8px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+h3 { font-size: 18px; margin: 22px 0 4px; }
+
+.updated { color: var(--soft); font-size: 14px; margin-top: 0; }
+
+a { color: var(--cyan); }
+a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; margin: 10px 0; font-size: 15px; }
+th, td { border: 1px solid var(--line); padding: 7px 9px; text-align: left; vertical-align: top; }
+th { background: #2c1759; }
+
+.hero { text-align: center; }
+.hero img { width: 160px; height: 160px; border-radius: 34px; }
+.hero p { font-size: 19px; }
+
+.links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 20px; }
+.links a {
+  background: var(--cyan);
+  color: #10062b;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+}
+
+footer { text-align: center; color: var(--soft); font-size: 14px; padding: 0 20px 30px; }
+
+@media (max-width: 600px) {
+  main { margin: 14px 8px; padding: 18px 16px; }
+  h1 { font-size: 28px; }
+}
